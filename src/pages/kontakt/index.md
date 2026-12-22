@@ -24,7 +24,7 @@ individualContacts:
       utveckling. Tidigare arbetade med utvecklingsforskning och insamling mot
       flyktingkriser.
     image:
-      src: src/assets/images/2-1-.png
+      src: ~/assets/images/skärmavbild-2026-12-22-kl.-18.04.52.png
     linkedIn: https://www.linkedin.com/in/theodor-wagner-robinson-957467169/
   - icon: tabler:armchair-2
     title: Meryem Saleh, Vice ordförande
@@ -70,6 +70,8 @@ individualContacts:
       src: ~/assets/images/skärmavbild-2026-12-22-kl.-17.47.22.png
   - icon: tabler:user
     title: Houda Oraham, Ledamot
+    image:
+      src: ~/assets/images/skärmavbild-2026-12-22-kl.-18.02.33.png
   - icon: tabler:user
     title: Asma Nour, Ekonomiansvarig
     description: Studerar Internationell Företagsekonomi och Politik vid Stockholms
