@@ -53,10 +53,10 @@ individualContacts:
     linkedIn: https://www.linkedin.com/in/aurora-isufi-886867218/
   - title: Agnyeshka Nemri, Ledamot
     mail: ""
-    description: Master i International Security från Sciences Po i Statsvetenskap
-      med erfarenhet från Migrationsverket, UD och FNs huvudkontor NewYork.
-      Jobbar som Associate Protection Officer – Community-Based Protection på
-      UNHCR i Rwanda.
+    description: Statsvetare med en master i International Security från Sciences Po
+      Paris och erfarenhet från Migrationsverket, Utrikesdepartementet och FN:s
+      huvudkontor i New York. Arbetar i dag på FN:s flyktingorgan (UNHCR) i
+      Rwanda.
     icon: tabler:user
     image:
       src: ~/assets/images/Agnyeshka.png
