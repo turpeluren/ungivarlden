@@ -38,7 +38,7 @@ individualContacts:
     mail: ""
     description: Kandidat i Global Utveckling från Stockholms universitet. Studerar
       master inom globalisering och jobbar på Fackförbudet ST.
-    icon: tabler:armchair-2
+    icon: tabler:user
     image:
       src: ~/assets/images/original-2c98cf20-e2b0-4a01-a480-2417aa4c2594.jpeg
     linkedIn: https://www.linkedin.com/in/yousraelmourabit/
@@ -56,7 +56,7 @@ individualContacts:
       med erfarenhet från Migrationsverket, UD och FNs huvudkontor NewYork.
       Jobbar som Associate Protection Officer – Community-Based Protection på
       UNHCR i Rwanda.
-    icon: tabler:layout-2
+    icon: tabler:user
     image:
       src: ~/assets/images/Agnyeshka.png
     linkedIn: https://www.linkedin.com/in/agnyeshka-nemri-a8b645228/
@@ -67,7 +67,7 @@ individualContacts:
       frågor, båda genom ideellt arbete
     image:
       src: ~/assets/images/skärmavbild-2026-12-22-kl.-17.47.22.png
-  - icon: tabler:school
+  - icon: tabler:user
     title: Houda Oraham, Ledamot
   - icon: tabler:user
     title: Asma Nour, Ekonomiansvarig
@@ -77,7 +77,7 @@ individualContacts:
     linkedIn: https://www.linkedin.com/in/asma-nour-2060a3211/
     image:
       src: ~/assets/images/skärmavbild-2026-12-22-kl.-17.53.22.png
-  - icon: tabler:user
+  - icon: tabler:message-chatbot
     title: Nora Sargin, Socialamedier-strateg
     description: "Studerar Globala Utvecklingsstudier vid Södertörns högskola. "
     linkedIn: https://www.linkedin.com/in/nora-sargin-902a3a316?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
