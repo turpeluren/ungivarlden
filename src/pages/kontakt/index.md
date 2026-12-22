@@ -25,6 +25,7 @@ individualContacts:
       flyktingkriser.
     image:
       src: src/assets/images/2-1-.png
+    linkedIn: https://www.linkedin.com/in/theodor-wagner-robinson-957467169/
   - icon: tabler:armchair-2
     title: Meryem Saleh, Vice ordförande
     image:
