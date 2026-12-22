@@ -5,7 +5,7 @@ image: ~/assets/images/globala-unga-i-stockholm.jpg
 publishDate: 2026-12-22T17:06:05.442Z
 endDate: 2027-09-30T16:10:36.952Z
 location: Stockholm
-draft: true
+draft: false
 ---
 Vi är glada att kunna berätta att Ung i världen har beviljats stöd från **Idéer för livet** för att genomföra projektet *Globala unga i Stockholm*!
 
